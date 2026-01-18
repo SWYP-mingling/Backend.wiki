@@ -19,6 +19,7 @@
 - [[Scrum #7 |Scrum #7]]
 
 
+
 ## ℹ️Convention
 
 - [[Ground Rule|Ground Rule]]
