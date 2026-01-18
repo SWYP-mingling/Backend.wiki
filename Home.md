@@ -1,7 +1,3 @@
-## Mingling
-
-<div markdown="1">
-
 ## 📆Daily
 
 ### **📒Scrum**
